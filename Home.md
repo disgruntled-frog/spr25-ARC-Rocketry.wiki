@@ -3,4 +3,4 @@ Testing out the Wiki pages for future notes as a potential alternative to the ob
 
 
 
-See the right panel for other notes.
+**See the right panel for other notes.**
